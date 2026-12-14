@@ -2,6 +2,8 @@
 
 # Hi, I'm Marijn 👋
 
+[![Discord activity](https://discord-activity-card.vercel.app/api/status/270309973823717377?profile=true&decoration=true&small_image=true&name_type=display)](https://discord.com/users/270309973823717377)
+
 
 [![Profile views](https://komarev.com/ghpvc/?username=Knakvocht&label=Profile+views&color=9d7cd8&style=flat-square)](https://github.com/Knakvocht)
 
