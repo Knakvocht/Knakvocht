@@ -1,14 +1,12 @@
 <div align="center">
 
-# Hoi, ik ben Marijn 👋
+# Hi, I'm Marijn 👋
 
-[![Profielweergaven](https://komarev.com/ghpvc/?username=Knakvocht&label=Profielweergaven&color=blueviolet&style=flat-square)](https://github.com/Knakvocht)
+[![Profile views](https://komarev.com/ghpvc/?username=Knakvocht&label=Profile+views&color=blueviolet&style=flat-square)](https://github.com/Knakvocht)
 
 </div>
 
-## Mijn projecten
+## My projects
 
-- 🎮 **[The Sims: Bustin' Again](https://github.com/Knakvocht/TheSims-BustinAgain)** — een fanproject dat de GBA-game lokaal omzet naar een native build voor Windows en Linux.
-- 🎸 **[RoboRiff](https://github.com/Knakvocht/RoboRiff)** — maakt van nummers speelbare gitaarcharts voor Clone Hero met lokale AI en aandacht voor speelbaarheid.
-
-Ik werk onder andere met **C++**, **Python** en **CMake**. Vaak ben ik bezig met het uitzoeken hoe iets werkt en het daarna ombouwen tot iets dat je echt kunt gebruiken.
+- 🎮 **[The Sims: Bustin' Again](https://github.com/Knakvocht/TheSims-BustinAgain)** — a fan project that recompiles the GBA game locally into native builds for Windows and Linux.
+- 🎸 **[RoboRiff](https://github.com/Knakvocht/RoboRiff)** — turns songs into playable Clone Hero charts using local AI transcription and playability-focused arrangements.
