@@ -2,8 +2,6 @@
 
 # Hi, I'm Marijn 👋
 
-[![Profile views](https://komarev.com/ghpvc/?username=Knakvocht&label=Profile+views&color=9d7cd8&style=flat-square)](https://github.com/Knakvocht)
-
 </div>
 
 ### Projects
