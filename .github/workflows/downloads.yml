@@ -1,0 +1,46 @@
+name: Total downloads
+
+on:
+  schedule:
+    - cron: '17 */6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: total-downloads
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          pages() {
+            gh api --paginate "$1?per_page=100" | jq -ce 'if type == "array" then . else error("Expected array") end'
+          }
+
+          total=$(
+            pages users/Knakvocht/repos |
+            jq -r '.[] | select(.private == false) | .full_name // error("Missing repository")' |
+            while read -r repo; do
+              pages "repos/$repo/releases" |
+              jq -r '.[] | select(.draft == false) | .id // error("Missing release ID")' |
+              while read -r release; do
+                pages "repos/$repo/releases/$release/assets"
+              done
+            done |
+            jq -s 'map(.[] | .download_count | if type == "number" and . >= 0 then . else error("Invalid count") end) | add // 0'
+          )
+
+          echo "{\"schemaVersion\":1,\"label\":\"Total downloads\",\"message\":\"$total\",\"color\":\"2ea44f\"}" > downloads.json
+          git add downloads.json
+          if ! git diff --cached --quiet; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "Update total downloads to $total"
+            git push
+          fi

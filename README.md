@@ -6,6 +6,7 @@
 
 [![Profile views](https://komarev.com/ghpvc/?username=Knakvocht&label=Profile+views&color=9d7cd8&style=flat-square)](https://github.com/Knakvocht)
 [![Total stars](https://img.shields.io/github/stars/Knakvocht?style=flat-square&label=Total%20stars&color=FFD700)](https://github.com/Knakvocht?tab=repositories)
+![Total downloads](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FKnakvocht%2FKnakvocht%2Fmain%2Fdownloads.json&style=flat-square)
 
 </div>
 
