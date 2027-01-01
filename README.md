@@ -16,3 +16,9 @@
 
 - [The Sims: Bustin' Again](https://github.com/Knakvocht/TheSims-BustinAgain) · GBA recompilation project for Windows and Linux.
 - [RoboRiff](https://github.com/Knakvocht/RoboRiff) · Local AI tool for creating playable Clone Hero charts.
+
+### Support and community
+
+Need help, found a bug or want release news? Join us on Discord.
+
+[![Fresh From The Jar Discord](https://img.shields.io/badge/Fresh%20From%20The%20Jar%20Discord-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.gg/KfHTEAZXQP)
